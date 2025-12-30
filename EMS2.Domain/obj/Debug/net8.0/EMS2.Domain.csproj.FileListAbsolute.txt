@@ -1,0 +1,11 @@
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\bin\Debug\net8.0\EMS2.Domain.deps.json
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\bin\Debug\net8.0\EMS2.Domain.dll
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\bin\Debug\net8.0\EMS2.Domain.pdb
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.AssemblyInfoInputs.cache
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.AssemblyInfo.cs
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.dll
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\refint\EMS2.Domain.dll
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\EMS2.Domain.pdb
+C:\Users\admin\Documents\Akshay Projects\GitHub\Projects\EMS2\EMS2.Domain\obj\Debug\net8.0\ref\EMS2.Domain.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "1noVzE2QylzPPR+Z2fRsMSeDMOSXwXGXRFsKN7YmbDw=",
+  "Source": "EMS2.API",
+  "BasePath": "_content/EMS2.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
